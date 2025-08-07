@@ -43,29 +43,6 @@ A full-stack e-commerce jewellery website built with Spring Boot backend and Rea
 - **HTML5**
 - **npm**
 
-## 📁 Project Structure
-
-```
-JEWELLERY-WEBSITE/
-├── Jewellery-website-backend-main/     # Spring Boot Backend
-│   ├── src/main/java/com/jewellery/
-│   │   ├── config/                     # Configuration classes
-│   │   ├── controller/                  # REST controllers
-│   │   ├── model/                      # Entity classes
-│   │   ├── repository/                  # Data access layer
-│   │   ├── service/                    # Business logic
-│   │   └── Jwt/                       # JWT authentication
-│   └── src/main/resources/
-│       └── application.properties      # Database configuration
-├── JEWELLER-WEBSITE-frontend-main/     # React Frontend
-│   ├── src/
-│   │   ├── components/                 # React components
-│   │   ├── pages/                      # Page components
-│   │   ├── services/                   # API services
-│   │   └── images/                     # Static images
-│   └── public/                         # Public assets
-└── README.md
-```
 
 ## 🚀 Getting Started
 
@@ -115,41 +92,10 @@ JEWELLERY-WEBSITE/
    ```
    The frontend will start on `http://localhost:3000`
 
-## 🔧 Configuration
-
-### Database Configuration
-Update `application-dev.properties`:
-```properties
-spring.datasource.url=jdbc:mysql://localhost:3306/dummy_db2
-spring.datasource.username=your_username
-spring.datasource.password=your_password
-```
 
 ### API Configuration
 The backend API runs on port 8080 by default. Update the frontend API base URL in the React services if needed.
 
-## 📚 API Endpoints
-
-### Authentication
-- `POST /api/auth/register` - User registration
-- `POST /api/auth/login` - User login
-- `GET /api/auth/profile` - Get user profile
-
-### Products
-- `GET /api/products` - Get all products
-- `GET /api/products/{id}` - Get product by ID
-- `POST /api/products` - Create new product
-- `PUT /api/products/{id}` - Update product
-- `DELETE /api/products/{id}` - Delete product
-
-### Categories
-- `GET /api/categories` - Get all categories
-- `POST /api/categories` - Create new category
-
-### Favorites
-- `GET /api/favorites` - Get user favorites
-- `POST /api/favorites` - Add to favorites
-- `DELETE /api/favorites/{id}` - Remove from favorites
 
 ## 🔐 Security Features
 
@@ -167,52 +113,3 @@ The backend API runs on port 8080 by default. Update the frontend API base URL i
 - **API Integration** - RESTful API communication
 - **Form Validation** - Client-side form validation
 - **Loading States** - User-friendly loading indicators
-
-## 🐛 Troubleshooting
-
-### Common Issues
-
-1. **Database Connection Error**
-   - Ensure MySQL is running
-   - Check database credentials in `application-dev.properties`
-   - Verify database `dummy_db2` exists
-
-2. **Port Already in Use**
-   - Change backend port in `application-dev.properties`
-   - Change frontend port by setting `PORT=3001` before `npm start`
-
-3. **CORS Issues**
-   - Backend CORS is configured for `http://localhost:3000`
-   - Update CORS configuration if using different frontend URL
-
-4. **JWT Token Issues**
-   - Check JWT secret in backend configuration
-   - Ensure proper token format in requests
-
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📝 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 👨‍💻 Author
-
-**Kalyan Pologi**
-- GitHub: [@kalyan-pologi](https://github.com/kalyan-pologi)
-
-## 🙏 Acknowledgments
-
-- Spring Boot team for the excellent framework
-- React team for the amazing frontend library
-- MySQL for the reliable database system
-- All contributors and supporters
-
----
-
-⭐ **Star this repository if you found it helpful!**
